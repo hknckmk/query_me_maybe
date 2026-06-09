@@ -1,0 +1,10 @@
+streamlit>=1.35.0
+python-terrier>=0.10.0
+ir_datasets>=0.5.8
+nltk>=3.8
+sentence-transformers>=2.7.0
+transformers
+torch
+pandas
+numpy
+tqdm
